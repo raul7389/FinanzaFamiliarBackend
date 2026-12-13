@@ -1,4 +1,4 @@
-﻿package com.finanzafamiliar.contabilidad.app;
+package com.finanzafamiliar.contabilidad.app;
 
 import com.finanzafamiliar.contabilidad.dao.MovimientoDAO;
 import com.finanzafamiliar.contabilidad.dao.UsuarioDAO;

@@ -1,4 +1,4 @@
-﻿-- ============================================================
+-- ============================================================
 -- Sistema de Contabilidad Familiar (FinanzaFamiliar)
 -- Script de creacion de base de datos y tablas para el modulo
 -- de Movimientos (ingresos y gastos)
