@@ -21,6 +21,7 @@ Módulo backend desarrollado en **Java 17** y **Apache Maven** para la gestión 
 ## Arquitectura del Proyecto
 
 El código sigue el patrón **DAO (Data Access Object)** separando el modelo de dominio, la conexión a base de datos, el acceso a datos y el punto de entrada:
+
 ```text
 FinanzaFamiliarBackend/
 ├── pom.xml
@@ -53,7 +54,7 @@ FinanzaFamiliarBackend/
 
 ## Instalación y Ejecución
 
-1. **Clonar el repositorio:** `git clone [https://github.com/raul7389/FinanzaFamiliarBackend.git](https://github.com/raul7389/FinanzaFamiliarBackend.git)`
+1. **Clonar el repositorio:** `git clone https://github.com/raul7389/FinanzaFamiliarBackend.git`
 2. **Preparar la base de datos en MySQL:** Ejecuta primero `sql/crear_usuario_bd.sql` y luego `sql/finanzafamiliar_movimientos.sql`. Si tus credenciales locales son distintas, ajústalas en `ConexionBD.java`.
 3. **Compilar el proyecto:** Ejecuta `mvn clean compile` en la raíz del proyecto.
 4. **Ejecutar las pruebas:** Corre la clase `com.finanzafamiliar.contabilidad.app.Main` desde VS Code o IntelliJ para validar la conexión JDBC y el ciclo CRUD completo sobre usuarios y movimientos.
