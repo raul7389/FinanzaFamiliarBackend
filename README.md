@@ -273,9 +273,9 @@ Si todo está bien configurado, la consola mostrará algo parecido a esto (los `
 [READ] Listado de usuarios registrados:
   Usuario{idUsuario=1, nombre='Raúl Ricardo Gómez Zamudio', correo='raul7389@gmail.com', rol='Administrador'}
   Usuario{idUsuario=2, nombre='Usuario Prueba', correo='usuario.prueba@finanzafamiliar.com', rol='Integrante'}
-  Usuario{idUsuario=3, nombre='Laura Morales', correo='laura.morales@finanzafamiliar.com', rol='Integrante'}
+  Usuario{idUsuario=3, nombre='Laura Perez', correo='laura.perez@finanzafamiliar.com', rol='Integrante'}
 
-[READ] Usuario consultado por id (3): Usuario{idUsuario=3, nombre='Laura Morales', ...}
+[READ] Usuario consultado por id (3): Usuario{idUsuario=3, nombre='Laura Perez', ...}
 
 [UPDATE] Usuario actualizado: true
 [UPDATE] Nuevo estado: Usuario{idUsuario=3, ..., correo='laura.m@finanzafamiliar.com', rol='Administradora'}
@@ -296,7 +296,7 @@ Si todo está bien configurado, la consola mostrará algo parecido a esto (los `
 ```
 
 > [!NOTE]
-> El usuario de prueba (*Laura Morales*) se **elimina al final** de su prueba, así que la tabla `usuario` no se llena de registros repetidos. En cambio, la prueba de movimientos deja guardado **un gasto** cada vez que se ejecuta.
+> El usuario de prueba (*Laura Perez*) se **elimina al final** de su prueba, así que la tabla `usuario` no se llena de registros repetidos. En cambio, la prueba de movimientos deja guardado **un gasto** cada vez que se ejecuta.
 
 ---
 
@@ -443,4 +443,5 @@ git push origin main
 Tecnólogo en Análisis y Desarrollo de Software · Ficha 3336193 · 2026
 
 </div>
+
 

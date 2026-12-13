@@ -1,4 +1,4 @@
-package com.finanzafamiliar.contabilidad.app;
+﻿package com.finanzafamiliar.contabilidad.app;
 
 import com.finanzafamiliar.contabilidad.dao.MovimientoDAO;
 import com.finanzafamiliar.contabilidad.dao.UsuarioDAO;
@@ -42,7 +42,7 @@ public class Main {
         System.out.println("=== FinanzaFamiliar - Modulo de Usuarios (CRUD con JDBC) ===");
 
         // 1) CREATE - registrar un nuevo integrante del grupo familiar
-        Usuario nuevoUsuario = new Usuario("Laura Morales", "laura.morales@finanzafamiliar.com", "Integrante");
+        Usuario nuevoUsuario = new Usuario("Laura Perez", "laura.perez@finanzafamiliar.com", "Integrante");
         int idUsuarioGenerado = usuarioDAO.insertar(nuevoUsuario);
         System.out.println("\n[CREATE] Usuario insertado con id: " + idUsuarioGenerado);
 
@@ -134,3 +134,4 @@ public class Main {
         }
     }
 }
+
